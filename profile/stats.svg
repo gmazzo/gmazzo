@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Guillermo Mazzola&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1220, Total Commits  (last year) : 350, Total PRs: 1074, Total Issues: 40, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 1219, Total Commits  (last year) : 350, Total PRs: 1074, Total Issues: 40, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 28.38964329989522;
+        stroke-dashoffset: 28.392242401553094;
       }
     }
   
